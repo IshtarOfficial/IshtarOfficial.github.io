@@ -71,24 +71,18 @@
       "label": "Cyberwitch.exe",
       "url": "https://ishtarofficial.github.io/ae-lexicon/cyberwitch-hex.html",
       "description": "Cyberwitch Prismatic Run - Retro Shooter Game"
-    }
-	    {
+    },
+	{
       "id": "cyber-archive",
       "label": "CYBERARCHIVE (W.I.P.)",
       "url": "https://ishtarofficial.github.io/Aevolution_Archive/cyberarchive/index.html",
       "description": "Ævolution Music Album Information & Music Lore"
     },
-    {
-      "id": "ave-ishtar",
-      "label": "Ave Ishtar",
-      "url": "https://sites.google.com/view/toshlyra",
-      "description": "In Hoc Signo Vinces — Usque Ad Finem"
-    }
-	    {
+	{
       "id": "dictionary",
       "label": "Æ-Dictionary",
       "url": "https://ishtarofficial.github.io/ae-lexicon/ae-dictionary/",
-      "description": "The Æ-Dictionary with Seaarch Function for Æ related terms"
+      "description": "The Æ-Dictionary with Search Function for Æ related terms"
     },
     {
       "id": "nocturne-player",
@@ -148,7 +142,7 @@
       "id": "soundcloud",
       "label": "SoundCloud",
       "url": "https://soundcloud.com/aevolution",
-      "description": "ÆVOLUTION MUSIC on Bandcamp"
+      "description": "ÆVOLUTION MUSIC on SoundCloud"
     }
   ]
 }
