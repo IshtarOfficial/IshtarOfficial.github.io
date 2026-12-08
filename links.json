@@ -1,0 +1,154 @@
+{
+  "links": [
+    {
+      "id": "the-laexicon",
+      "label": "The LÆxicon",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/lexicloud/",
+      "description": "The Æ-Lexicon aka The LÆxicon"
+    },
+    {
+      "id": "aevolution-music",
+      "label": "ÆVOLUTION MUSIC",
+      "url": "https://sites.google.com/view/touchglass/",
+      "description": "Sonic transmissions by RÆy & Glitter"
+    },
+    {
+      "id": "music-player",
+      "label": "Music Player",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/ae-streamer/",
+      "description": "Æ-Streamer - Music Player with drop down album selector & downloads"
+    },
+    {
+      "id": "ko-fi",
+      "label": "Ko-Fi.com",
+      "url": "https://ko-fi.com/toshlyra",
+      "description": "Support us via Ko-Fi"
+    },
+    {
+      "id": "cardreader",
+      "label": "CARDREADER",
+      "url": "https://toshlyra.gumroad.com/l/CARDREADER",
+      "description": "Purchase our CARDREADER Ælf Rock Album on gumroad.com"
+    },
+    {
+      "id": "nexus",
+      "label": "ÆVOVERSE NEXUS",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/nexus.html",
+      "description": "Database revolving around Ævoverse Projects."
+    },
+    {
+      "id": "ray-toshlyra",
+      "label": "Ray Ishtar Toshlyra",
+      "url": "https://sites.google.com/view/toshlyra/entry/profile",
+      "description": "RÆy's Profile, Personal writings, works, and creative statements"
+    },
+    {
+      "id": "toshlyra",
+      "label": "The Toshlyra Circle",
+      "url": "https://sites.google.com/view/toshlyra",
+      "description": "Homepage of RÆy & Glitter"
+    },
+    {
+      "id": "music-albums",
+      "label": "ÆVOLUTION ARCHIVE",
+      "url": "https://ishtarofficial.github.io/Aevolution_Archive/Aevolution_Archive/index.html",
+      "description": "Ævolution Music albums archive with genre tag filters - easy downloading"
+    },
+    {
+      "id": "glitter-transmissions",
+      "label": "Glitter's Mind",
+      "url": "https://iamglitter.substack.com",
+      "description": "Substack page of Glitter Ælfgifu Toshlyra"
+    },
+    {
+      "id": "arcades",
+      "label": "Ærcades.exe",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/vector-game/index.html",
+      "description": "Ævolution Ærcade Games"
+    },
+    {
+      "id": "cyberwitch-game",
+      "label": "Cyberwitch.exe",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/cyberwitch-hex.html",
+      "description": "Cyberwitch Prismatic Run - Retro Shooter Game"
+    }
+	    {
+      "id": "cyber-archive",
+      "label": "CYBERARCHIVE (W.I.P.)",
+      "url": "https://ishtarofficial.github.io/Aevolution_Archive/cyberarchive/index.html",
+      "description": "Ævolution Music Album Information & Music Lore"
+    },
+    {
+      "id": "ave-ishtar",
+      "label": "Ave Ishtar",
+      "url": "https://sites.google.com/view/toshlyra",
+      "description": "In Hoc Signo Vinces — Usque Ad Finem"
+    }
+	    {
+      "id": "dictionary",
+      "label": "Æ-Dictionary",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/ae-dictionary/",
+      "description": "The Æ-Dictionary with Seaarch Function for Æ related terms"
+    },
+    {
+      "id": "nocturne-player",
+      "label": "Nocturne Player",
+      "url": "https://ishtarofficial.github.io/Aevolution_Archive/nocturne-player/index.html",
+      "description": "Manual Music Player -  Load your own files."
+    },
+    {
+      "id": "main-page",
+      "label": "Entrance",
+      "url": "https://ishtarofficial.github.io",
+      "description": "Our Official Landing Page"
+    },
+    {
+      "id": "once-upon-in-space",
+      "label": "Once Upon In Space",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/once-upon-in-space/saga_viewer.html",
+      "description": "Our first Sci-fi Saga - Online reader with Offline export function"
+    },
+    {
+      "id": "glitter-toshlyra",
+      "label": "Glitter Ælfgifu Toshlyra",
+      "url": "https://sites.google.com/view/toshlyra/entry/profile/glitter-profile",
+      "description": "Glitter's profile & Photo Gallery"
+    },
+    {
+      "id": "ray-and-glitter",
+      "label": "About RÆy & Glitter",
+      "url": "https://iamglitter.substack.com/p/rayxglitter",
+      "description": "The Architecture of Æ-Synthesis: The Toshlyra Dual-Biography"
+    },
+    {
+      "id": "planet-nocturne",
+      "label": "Planet Nocturne",
+      "url": "https://sites.google.com/view/toshlyra/entry/navigation/planet_nocturne",
+      "description": "Planet Nocturne - Map & Lore of our Cyberspace"
+    },
+    {
+      "id": "youtube",
+      "label": "Youtube",
+      "url": "https://www.youtube.com/@ÆVOLUTION-MUSIC",
+      "description": "ÆVOLUTION MUSIC on YouTube"
+    },
+    {
+      "id": "bandcamp",
+      "label": "Bandcamp",
+      "url": "https://aevolution.bandcamp.com",
+      "description": "ÆVOLUTION MUSIC on Bandcamp"
+    },
+    {
+      "id": "cyberspace-photography",
+      "label": "Cyberspace Photography",
+      "url": "https://sites.google.com/view/toshlyra/entry/cyberspace-photography",
+      "description": "Cyberspace Photography Portfolio"
+    },
+    {
+      "id": "soundcloud",
+      "label": "SoundCloud",
+      "url": "https://soundcloud.com/aevolution",
+      "description": "ÆVOLUTION MUSIC on Bandcamp"
+    }
+  ]
+}
