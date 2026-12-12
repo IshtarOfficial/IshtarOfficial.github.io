@@ -7,6 +7,12 @@
       "description": "The Æ-Lexicon aka The LÆxicon"
     },
     {
+      "id": "cybertile",
+      "label": "Cybertile Music Player",
+      "url": "https://ishtarofficial.github.io/ae-lexicon/cybertile.html",
+      "description": "Easy Album Selector & Music Player"
+    },
+	{
       "id": "aevolution-music",
       "label": "ÆVOLUTION MUSIC",
       "url": "https://sites.google.com/view/touchglass/",
