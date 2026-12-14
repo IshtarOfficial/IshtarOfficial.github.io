@@ -1,38 +1,38 @@
 {
   "title": "Midnight Transit",
-  "description": "Replace any `id` value below with a Google Drive file ID (e.g. 1AbCdEfGhIjKlMnOpQrStUvWxYz) or a relative image path.",
+  "description": "Replace any `id` value below with a Google Drive file ID (e.g. 1iJ7oGKxOrtpmqsmPle1ANYnOFjxWiy5k) or a relative image path.",
   "images": [
     {
-      "id": "./src/assets/images/cyber_rain_overpass_1797288819685.jpg",
-      "caption": "Overpass 04 — Rainlight & Sodium Haze",
+      "id": "1iJ7oGKxOrtpmqsmPle1ANYnOFjxWiy5k",
+      "caption": "Glitter - Prismatic Pleasure",
       "link": "https://ishtarofficial.github.io",
-      "aspect": "4/3"
+      "aspect": "16/9"
     },
     {
-      "id": "./src/assets/images/cyber_server_cathedral_1797288820526.jpg",
-      "caption": "Subterranean Vault — Obsidian Fiber Nave",
+      "id": "1f-cWDSWoqEyCLaYKJsMxSMLMWO4jMNuy",
+      "caption": "Glitter Ælfgifu Toshlyra",
       "link": "https://ishtarofficial.github.io",
       "aspect": "3/4"
     },
     {
-      "id": "./src/assets/images/cyber_neon_transit_1797288820562.jpg",
+      "id": "1FaZhnmHx7eJMRjb8GupH7Wuai54ps-hD",
       "caption": "",
       "link": "https://ishtarofficial.github.io",
       "aspect": "16/9"
     },
     {
-      "id": "./src/assets/images/cyber_hologram_arcade_1797288822256.jpg",
-      "caption": "Sector Nine Alleyway — 03:14 AM",
+      "id": "1OLjTGW5RiOCcH_BTAxif3TVzzcKgkWjc",
+      "caption": "Glitter Ælfgifu Toshlyra",
       "aspect": "4/3"
     },
     {
-      "id": "./src/assets/images/cyber_orbital_spire_1797288822084.jpg",
-      "caption": "Cloudline Spire — Magenta Beacon",
+      "id": "1VQF42pDq2p1PUfPUIhY2-hVKCdWmbtXK",
+      "caption": "Glitter Ælfgifu Toshlyra",
       "link": "https://ishtarofficial.github.io",
       "aspect": "3/4"
     },
     {
-      "id": "./src/assets/images/cyber_prism_corridor_1797288823615.jpg",
+      "id": "1QB3bNT4TGeZ-ayYbaAIga1xA6QD0gVKj",
       "trimBorder": true,
       "aspect": "1/1"
     }
