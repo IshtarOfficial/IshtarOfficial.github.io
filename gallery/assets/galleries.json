@@ -1,0 +1,17 @@
+{
+  "default": "gallery-01.json",
+  "galleries": [
+    {
+      "file": "gallery-01.json",
+      "label": "gallery-01.json — Midnight Transit"
+    },
+    {
+      "file": "gallery-02.json",
+      "label": "gallery-02.json — Monolith & Prism"
+    },
+    {
+      "file": "gallery-03.json",
+      "label": "gallery-03.json — Nocturne Archive"
+    }
+  ]
+}

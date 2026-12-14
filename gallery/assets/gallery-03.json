@@ -1,0 +1,32 @@
+{
+  "title": "Nocturne Archive",
+  "images": [
+    {
+      "id": "./src/assets/images/cyber_hologram_arcade_1797288822256.jpg",
+      "caption": "Rain-Slicked Passage — Cyan Reflection",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "4/3"
+    },
+    {
+      "id": "./src/assets/images/cyber_neon_transit_1797288820562.jpg",
+      "caption": "Maglev Platform — Departure Streak",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "16/9"
+    },
+    {
+      "id": "./src/assets/images/cyber_rain_overpass_1797288819685.jpg",
+      "aspect": "4/3"
+    },
+    {
+      "id": "./src/assets/images/cyber_prism_corridor_1797288823615.jpg",
+      "caption": "Obsidian Aperture — Prism Beam",
+      "trimBorder": true,
+      "aspect": "1/1"
+    },
+    {
+      "id": "./src/assets/images/cyber_server_cathedral_1797288820526.jpg",
+      "caption": "Data Sanctuary — Axial Symmetry",
+      "aspect": "3/4"
+    }
+  ]
+}

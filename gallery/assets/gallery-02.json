@@ -1,0 +1,27 @@
+{
+  "title": "Monolith & Prism",
+  "images": [
+    {
+      "id": "./src/assets/images/cyber_prism_corridor_1797288823615.jpg",
+      "caption": "Refraction Study I — Spectral Corridor",
+      "link": "https://ishtarofficial.github.io",
+      "trimBorder": true,
+      "aspect": "1/1"
+    },
+    {
+      "id": "./src/assets/images/cyber_orbital_spire_1797288822084.jpg",
+      "caption": "Monolith Elevation — Indigo Storm Front",
+      "aspect": "3/4"
+    },
+    {
+      "id": "./src/assets/images/cyber_server_cathedral_1797288820526.jpg",
+      "aspect": "3/4"
+    },
+    {
+      "id": "./src/assets/images/cyber_rain_overpass_1797288819685.jpg",
+      "caption": "Elevated Viaduct — Long Exposure",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "4/3"
+    }
+  ]
+}

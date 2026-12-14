@@ -1,0 +1,40 @@
+{
+  "title": "Midnight Transit",
+  "description": "Replace any `id` value below with a Google Drive file ID (e.g. 1AbCdEfGhIjKlMnOpQrStUvWxYz) or a relative image path.",
+  "images": [
+    {
+      "id": "./src/assets/images/cyber_rain_overpass_1797288819685.jpg",
+      "caption": "Overpass 04 — Rainlight & Sodium Haze",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "4/3"
+    },
+    {
+      "id": "./src/assets/images/cyber_server_cathedral_1797288820526.jpg",
+      "caption": "Subterranean Vault — Obsidian Fiber Nave",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "3/4"
+    },
+    {
+      "id": "./src/assets/images/cyber_neon_transit_1797288820562.jpg",
+      "caption": "",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "16/9"
+    },
+    {
+      "id": "./src/assets/images/cyber_hologram_arcade_1797288822256.jpg",
+      "caption": "Sector Nine Alleyway — 03:14 AM",
+      "aspect": "4/3"
+    },
+    {
+      "id": "./src/assets/images/cyber_orbital_spire_1797288822084.jpg",
+      "caption": "Cloudline Spire — Magenta Beacon",
+      "link": "https://ishtarofficial.github.io",
+      "aspect": "3/4"
+    },
+    {
+      "id": "./src/assets/images/cyber_prism_corridor_1797288823615.jpg",
+      "trimBorder": true,
+      "aspect": "1/1"
+    }
+  ]
+}
