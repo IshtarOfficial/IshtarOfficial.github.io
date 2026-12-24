@@ -145,6 +145,18 @@
       "description": "Cyberspace Photography Portfolio"
     },
     {
+      "id": "monowire",
+      "label": "MONOWIRE",
+      "url": "https://ishtarofficial.github.io/monowire.html",
+      "description": "Image Editor - Resizing - Cropping - Effects - Export"
+    },
+    {
+      "id": "echotron",
+      "label": "ECHOTRON",
+      "url": "https://ishtarofficial.github.io/echotron.html",
+      "description": "Audio Editor - Trimming - Stereo - Effects - Export"
+    },
+    {
       "id": "soundcloud",
       "label": "SoundCloud",
       "url": "https://soundcloud.com/aevolution",
